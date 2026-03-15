@@ -1,0 +1,224 @@
+[
+  {
+    "type": "div",
+    "text": "EZAI - 使用指导",
+    "html": "EZAI - 使用指导"
+  },
+  {
+    "type": "div",
+    "text": "方案一：双机方案（推荐）",
+    "html": "方案一：双机方案（推荐）"
+  },
+  {
+    "type": "div",
+    "text": "EZAI安装教程（双机模式）",
+    "html": "EZAI安装教程（双机模式）"
+  },
+  {
+    "type": "h1",
+    "text": "EZAI安装教程（双机模式）",
+    "html": "EZAI安装教程（双机模式）"
+  },
+  {
+    "type": "h4",
+    "text": "配置EZAI双机环境",
+    "html": "配置EZAI双机环境\n"
+  },
+  {
+    "type": "p",
+    "text": "主机下载 remote_clien",
+    "html": "主机下载 <a href=\"https://eztech.tel:444/index.php/s/aKy9wXNMwnA9oGN\" target=\"_blank\" rel=\"noopener nofollow ugc\" class=\"sc-hKanyg cWlatE\"><span text-decoration=\"underline\" data-disable-inline-comment=\"false\" class=\"sc-eoPLwk eXGIZQ\">remote_clien</span></a>\n"
+  },
+  {
+    "type": "p",
+    "text": "副机下载EZAI（AI本体程序）",
+    "html": "副机下载EZAI（AI本体程序）\n"
+  },
+  {
+    "type": "p",
+    "text": "下载地址：EZAI",
+    "html": "下载地址：<a href=\"https://eztech.tel:444/index.php/s/FAfCn5wg76FRj7f\" target=\"_blank\" rel=\"noopener nofollow ugc\" class=\"sc-hKanyg cWlatE\"><span text-decoration=\"underline\" data-disable-inline-comment=\"false\" class=\"sc-eoPLwk eXGIZQ\">EZAI</span></a>\n"
+  },
+  {
+    "type": "p",
+    "text": "NVIDIV 10系显卡和AMD显卡请关闭AI推理设置里的使用NVIDIV显卡选项。",
+    "html": "NVIDIV 10系显卡和AMD显卡请关闭AI推理设置里的使用NVIDIV显卡选项。\n"
+  },
+  {
+    "type": "p",
+    "text": "副机下载Kmbox net调用所需环境",
+    "html": "副机下载Kmbox net调用所需环境\n"
+  },
+  {
+    "type": "p",
+    "text": "下载地址：Visual Studio Tools",
+    "html": "下载地址：<a href=\"https://visualstudio.microsoft.com/zh-hant/downloads/\" target=\"_blank\" rel=\"noopener nofollow ugc\" class=\"sc-hKanyg cWlatE\"><span text-decoration=\"underline\" data-disable-inline-comment=\"false\" class=\"sc-eoPLwk eXGIZQ\">Visual Studio Tools</span></a>\n"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgBe4aJHfaR7vjkrVgetoziSYtqmMVe5fqVnFY47tFWKqr3GRgdQEHJ32wdKTuGN2afDnbgKNYjFkUVDSJb2LuaRxS/image.jpg"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgCF5PKbd5BDEbLNQ1XQWLoGCZ9PqQAPHY4o4gdoiQjthfJgTNnLAznvxg8hYyT1SE6MxnHd9iKZgyVXVH3Euy8UUE/image.jpg"
+  },
+  {
+    "type": "p",
+    "text": "下载Kmbox net设备驱动 (副机操作）",
+    "html": "下载Kmbox net设备驱动 <span class=\"sc-eoPLwk bIFQxe\"><span class=\"sc-eoPLwk jexCuK\">(副机操作）</span></span>\n"
+  },
+  {
+    "type": "p",
+    "text": "下载地址：Kmbox net驱动",
+    "html": "下载地址：<a href=\"https://www.kmbox.top/wiki_doc/kmboxNet/site/tools/kmboxNetDriver.zip\" target=\"_blank\" rel=\"noopener nofollow ugc\" class=\"sc-hKanyg cWlatE\"><span text-decoration=\"underline\" data-disable-inline-comment=\"false\" class=\"sc-eoPLwk eXGIZQ\">Kmbox net驱动</span></a>\n"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgBF7tPNcS8wDRPPCsgudmLbLWQMQpZQ7izdGTuryv581U1upfoKbTdfgMMeAp8Q3GFbcjmY8W62zv2Q1jEPvWWF3Y/image.jpg"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgDZ9t1ya6wEHk4eArAVuA7VdxVT2X8mzVNREvCus6QvUwzCsbqcG2pk5zYdXLy9wBZjnUjjuTNnT1MgEwRDJb4bVv/image.jpg"
+  },
+  {
+    "type": "p",
+    "text": "安装成功会显示驱动预安装成功 / 驱动安装成功",
+    "html": "安装成功会显示驱动预安装成功 / 驱动安装成功\n"
+  },
+  {
+    "type": "p",
+    "text": "插好Kmbox net盒子",
+    "html": "插好Kmbox net盒子\n"
+  },
+  {
+    "type": "p",
+    "text": "看盒子背面，网口插副机，游戏机插主机。看盒子正面，右上角的USB口插鼠标，键盘不需要插。",
+    "html": "看盒子背面，网口插副机，游戏机插主机。看盒子正面，右上角的USB口插鼠标，键盘不需要插。\n"
+  },
+  {
+    "type": "p",
+    "text": "设置Kmbox net IP:(副机操作）",
+    "html": "设置Kmbox net IP:<span class=\"sc-eoPLwk bIFQxe\"><span class=\"sc-eoPLwk jexCuK\">(副机操作）</span></span>\n"
+  },
+  {
+    "type": "p",
+    "text": "系统开始菜单里搜索 - 控制面板",
+    "html": " 系统开始菜单里搜索 - 控制面板\n"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgAKnoEKXGPBCYqEZVutt5fTwcnnhqYcpGeB1VqfyMVRQV9VYb41muNbTiVNYt6ByZimGFAcvvhDQZS1cbvxhLF5aW/image.jpg"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgBuocRjQzsubnxwC1EeNGTHS1RNn2QYyXqwxaX3tF3ttQ8bEA2zuiNjcj9dd5osq23JrPvMNTEpS94NyP51jpiJJi/image.jpg"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgAcpW4TPpKo9QH6imqWReVC2uPXnuZpX5GMRaNxyK6AsXPo1q1zVRYwWjScX8KFAgfrdCiZuAWCFPi6XEJqfowUKF/image.jpg"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzg8qdvYkDH7HyQuhTcvg1spRn4L2Px2Nmb1JLN2cubWSjucDzQVUHF5hhASbjL9iyZdpeLwtR7D8tMeJsehjvy7FBp/image.jpg"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgBrnkSsPSp4UVh26vqtDNUUrqMC3Ujt6x8KALYsDCpS36qaoiFG4Wj3BxvwrVQKYEdBzMAXTRuHVp2WxXe7DRXJeA/image.jpg"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgAC5xb8uMUmbrhXySW7UTevw6x4ps2uMzkZvq6dtR4Stj2oLD9RobhcPMmd4xq7VHGzFNsU5esrd5mjnz2uKf7oF2/image.jpg"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzg9Zt88SSiQ6cxEsuXycQR9g28opRvpjowcX9pA3yJTtE7gzpxssGmiQeSWfUaJBzbvpRc4gF5nRw5LS3dCMeRBXQn/image.jpg"
+  },
+  {
+    "type": "p",
+    "text": "最后点击确定/应用",
+    "html": "最后点击确定/应用\n"
+  },
+  {
+    "type": "p",
+    "text": "双击AI程序连接（前置条件为两台电脑连接的必须是同一个局域网 也就是同一个路由器）",
+    "html": "双击AI程序连接（前置条件为两台电脑连接的必须是同一个局域网 也就是同一个路由器）\n"
+  },
+  {
+    "type": "p",
+    "text": "以管理员运行remote_client.exe （主机程序）",
+    "html": " 以管理员运行remote_client.exe （主机程序）\n"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgD9RQkxkSSP2aW8fkKhN15EocxndJ95gYU7SK8XnAY7JsKzsSkbao6YGcgDKLoVnPT2eE2wurcFgKnQtYMoK73WwZ/image.jpg"
+  },
+  {
+    "type": "p",
+    "text": "记住第一个IP地址",
+    "html": "记住第一个IP地址\n"
+  },
+  {
+    "type": "p",
+    "text": "IP地址通常为：192.168.*.*",
+    "html": "IP地址通常为：192.168.*.*\n"
+  },
+  {
+    "type": "p",
+    "text": "以管理员运行EZAI.exe （副机程序)",
+    "html": "以管理员运行EZAI.exe （副机程序)\n"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgArSZncfSznMrQuirHQUFUchmgFAFjGvbyrzGQHxMxPuXKh18ey5ZvV2KNgcSAvjfUEEUndGYj67yRmUpNsipib6N/image.jpg"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgAdv7SYoyx2JBbzbR7bEYXq3V7kERrWkzGEu8fM8kNLhjE7oQ6WwiaFimy5ANd3N4KFhkWfTKWXHYaeMbaQr36dSw/image.jpg"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgBwR41Yfk3iKoPyWVjS51cHE4KmYPTuaq4ctb57D2CoUpnd36QP39bWhQjM4PHm3TAZX2JMBnTFAiabvvGNqYp5YT/image.jpg"
+  },
+  {
+    "type": "p",
+    "text": "回到主机程序文件夹",
+    "html": "回到主机程序文件夹\n"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgA9hRK5BUZx33R66z7yYz52jo8Xk4nEnKjsmvT3ocimjQ7q2Ps5FBXLeCe5wEQoPbwHBAkYUQBaVBvKZhTGz8NuBb/image.jpg"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgCV2FCy97V7DxNiQ61hVR48H41cKJNc9EnEe2tq33o1ywwZvRYMwpKEdsGcMGNgpwNNAeiFN1tfHDVzgd3HZ93jxM/image.jpg"
+  },
+  {
+    "type": "img",
+    "src": "https://secure-res.craft.do/v2/2ZotBP416oGqi8M9hTaqRfhkwphDo9xGTLkGLcWRyLG2pv54NL1P9N6pVg6ri8GGn1GJMxjNbK9BLBJM23xE731TfktenyhVAdW8TbhcPVrkoKjjfBPK2WRJFQ1XSsgCcCKjaYsmsoXR9k58zkuuKEKzgAHthpdHvKHhr9VExhzw8rvqyujP9mbSEBf3RHSkSdGGsMLDxDiQeHe5JEdrAAfH1pNJE1PnL15KZWGfHXDVHKJqY/image.jpg"
+  },
+  {
+    "type": "p",
+    "text": "改完记得保存",
+    "html": "改完记得保存\n"
+  },
+  {
+    "type": "p",
+    "text": "主 / 副 全部关闭防火墙 （如果弹出允许通过防火墙的选项请全部同意 专用网络 / 公共网络）",
+    "html": "主 / 副 全部关闭防火墙 （如果弹出允许通过防火墙的选项请全部同意 专用网络 / 公共网络）\n"
+  },
+  {
+    "type": "p",
+    "text": "重新以管理员运行remote_client.exe",
+    "html": "重新以管理员运行remote_client.exe\n"
+  },
+  {
+    "type": "p",
+    "text": "副机EZAI程序填写好卡密，选择要游玩的游戏，点击开始，到这就完成了，如果没连接成功请检查以上步骤是否操作正确！",
+    "html": "副机EZAI程序填写好卡密，选择要游玩的游戏，点击开始，到这就完成了，如果没连接成功请检查以上步骤是否操作正确！\n"
+  },
+  {
+    "type": "p",
+    "text": "游戏参数建议请回到项目介绍，点击对应目前支持的游戏即可看到>_<。",
+    "html": "游戏参数建议请回到项目介绍，点击对应目前支持的游戏即可看到&gt;_&lt;。\n"
+  }
+]
